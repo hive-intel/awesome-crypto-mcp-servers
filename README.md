@@ -854,6 +854,7 @@ must stay behind explicit user confirmation and tight limits.
 - [WAIaaS](https://github.com/minhoyoo-iotrust/WAIaaS) - Self-hosted EVM and Solana wallet daemon with MCP, policy controls, spending limits, approval tiers, and kill-switch controls for agent transactions.
 - [Agenti](https://github.com/nirholas/agenti) - Wallet-enabled AI agent framework for EVM, Solana, x402 payments, and MCP-compatible agents.
 - [MCP Crypto Wallet EVM](https://github.com/dcSpark/mcp-cryptowallet-evm) - EVM crypto wallet MCP from dcSpark.
+- [lockout-mcp](https://github.com/lockoutgate/lockout) - Local stdio MCP for one lockout account on Robinhood Chain, a stock-token account whose owner seals ten trading rules in the contract; five read and preview tools need no key, `buy` and `sell` sign only with a local agent key file, and the contract halts buys at the owner's loss limit and lets only the owner withdraw.
 
 ## Related Lists and Directories
 
