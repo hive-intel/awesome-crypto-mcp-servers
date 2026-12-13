@@ -706,6 +706,8 @@ This is a curated list, not an add-only catalog. Entries should stay useful to a
 - [Algorand MCP](https://github.com/GoPlausible/algorand-mcp) - GoPlausible server and client for Algorand developer documentation, wallet management, transaction handling, and Blockchain state queries.
 - [ZetaChain CLI MCP](https://github.com/zeta-chain/cli) - ZetaChain CLI with MCP installation support for universal smart-contract workflows across connected chains.
 
+- [AgentRoute](https://github.com/adityawirawan002/agentroute) - Zero-dependency, keyless multi-chain swap, bridge, and MEV-protected quote MCP across 59 chains (Relay.link bridging, 6-chain EVM KyberSwap, CoW Swap MEV intents on Ethereum/Base/Arbitrum/Gnosis, and Solana Jupiter Ultra). Hosted Streamable HTTP at `https://route.monis.dpdns.org/mcp` and local stdio (`node bin/agentroute-mcp.mjs`). Read-only quotes and unsigned transaction calldata only — never holds keys or signs.
+
 ## DeFi, Markets, and Trading
 
 Use this section by execution boundary: CoinGecko, CoinMarketCap,
@@ -773,6 +775,9 @@ deployments, private keys, or elevated API-key permissions.
 - [Crypto Indicators MCP](https://github.com/kukapay/crypto-indicators-mcp) - Technical-analysis indicators and strategy signals for cryptocurrency agents.
 - [Chainlink Feeds MCP](https://github.com/kukapay/chainlink-feeds-mcp) - Chainlink price-feed MCP for decentralized on-chain market data.
 
+- [FundingRadar](https://github.com/adityawirawan002/funding-radar) - Cross-venue perpetual funding-rate arbitrage MCP comparing Hyperliquid, Binance, Bybit, Lighter, dYdX v4, Aster DEX, and Bitget with open-interest filters and 7d taker-fee-adjusted net APR. Hosted Streamable HTTP at `https://funding.monis.dpdns.org/mcp` (free keyless tools) and local stdio (`node bin/funding-radar-mcp.mjs`). Strictly read-only analytics — no signing or trading.
+- [LoopGuard](https://github.com/adityawirawan002/loopguard) - Pendle v2 PT fixed-yield and Morpho Blue lending loop / utilization risk MCP covering Ethereum, Base, and Arbitrum (3x/5x leveraged loop Net APR, utilization kink warnings, and inversion flags). Hosted Streamable HTTP at `https://yield.monis.dpdns.org/mcp` (free keyless tools) and local stdio (`node bin/loopguard-mcp.mjs`). Strictly read-only analytics — no signing or trading.
+
 ## NFTs and Marketplaces
 
 - [OpenSea MCP](https://docs.opensea.io/reference/mcp) - Official OpenSea MCP for AI access to NFTs, tokens, collections, accounts, portfolio analytics, marketplace listings, offers, drops, swaps, and ready-to-sign trading actions across supported chains.
@@ -789,6 +794,9 @@ ownership, portfolio, collection, and explorer workflows.
 - [Polymarket MCP Server](https://github.com/caiovicentino/polymarket-mcp-server) - Active Polymarket-specific MCP with 45 tools across market discovery, analysis, trading, portfolio management, WebSocket monitoring, dashboard workflows, and configurable safety limits; private keys, orders, exposure, and automated strategies are high-risk.
 - [Polymarket MCP](https://github.com/berlinbra/polymarket-mcp) - Smithery-listed Python MCP for lightweight Polymarket market data, including market info, market lists, current prices, and historical price or volume data.
 - [Polymarket Rust MCP](https://github.com/ozgureyilmaz/polymarket-mcp) - Rust CLI and MCP server for active/trending Polymarket markets, search, market details, prices, JSON output, table output, and local compiled workflows.
+
+- [Sharp](https://github.com/adityawirawan002/sharp-radar) - Real-time Polymarket `/v2/trades` whale print (`$2,500+`) and multi-wallet convergence cluster radar (0-100 score) with liquidity shock flags. Hosted Streamable HTTP at `https://sharp.monis.dpdns.org/mcp` (free keyless preview tool) and local stdio (`node bin/sharp-radar-mcp.mjs`). Strictly read-only market data — no signing or trading.
+- [CrossArb](https://github.com/adityawirawan002/crossarb) - Cross-platform Polymarket vs Kalshi (+ Limitless Base) arbitrage and spread scanner with strict entity/date/bucket matching and Kalshi taker-fee net edge. Hosted Streamable HTTP at `https://arb.monis.dpdns.org/mcp` (free keyless top-10 tools) and local stdio (`node bin/crossarb-mcp.mjs`). Strictly read-only market data — no signing or trading.
 
 ## Security and Risk
 
