@@ -816,6 +816,7 @@ entries for narrower chain, attestation, wallet, or protocol-specific checks.
 - [Crypto Orderbook MCP](https://github.com/kukapay/crypto-orderbook-mcp) - Order-book depth and imbalance analysis across major crypto exchanges.
 - [Crypto Whitepapers MCP](https://github.com/kukapay/crypto-whitepapers-mcp) - Structured whitepaper knowledge base for crypto research agents.
 - [BlockBeats MCP](https://github.com/BlockBeatsOfficial/blockbeats-MCP) - Official BlockBeats MCP for crypto newsflashes, articles, market metrics, ETF flows, stablecoins, macro signals, and derivatives research.
+- [Moon Catcher Wire](https://www.mooncatcherwire.com/agents/) - Free, keyless read-only remote MCP server (Streamable HTTP at `https://mooncatcherwire.com/mcp`, listed in the official MCP Registry) for crypto news ranked by AI market-impact score, with search, topics, a daily digest and Bitcoin signals.
 
 ## Agent Wallets and On-chain Actions
 
