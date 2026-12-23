@@ -804,6 +804,7 @@ entries for narrower chain, attestation, wallet, or protocol-specific checks.
 - [Armor Crypto MCP](https://github.com/armorwallet/armor-crypto-mcp) - Alpha wallet and trading MCP for Solana-first wallet management, swaps, DCA, scheduled orders, limit orders, staking, token search, and strategy workflows; API keys, wallet actions, swaps, and automated orders are high-risk.
 - [SolanaShield MCP](https://github.com/ElromEvedElElyon/solanashield-mcp) - Solana smart-contract security MCP with vulnerability-pattern checks.
 - [Sperax Crypto MCP](https://github.com/Sperax/sperax-crypto-mcp) - Protocol-specific MCP for USDs, SPA, veSPA, Demeter, peg health, collateral, strategy, yield, and vault-risk workflows on Arbitrum and BNB Chain.
+- [TxGuard MCP Server](https://github.com/idioma/txguard) - Pre-sign transaction firewall, same-block sell-back token honeypot simulator, and EIP-712/x402 payment checker across 10 EVM chains and Solana via remote Streamable HTTP MCP (`https://txguard.aiutino-sfida.workers.dev/mcp`, 14 tools: 7 free EIP-191 signed verdicts + 7 paid `@x402/mcp` forensic reports).
 
 ## Web3 Social, News, Sentiment, and Research Signals
 
