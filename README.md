@@ -680,6 +680,7 @@ This is a curated list, not an add-only catalog. Entries should stay useful to a
 - [Lightning Wallet MCP](https://github.com/lightningfaucet/lightning-wallet-mcp) - Bitcoin Lightning wallet MCP and CLI for agent payments, invoices, L402 support, and Lightning-native tool access.
 - [Bortlesboat Bitcoin MCP](https://github.com/Bortlesboat/bitcoin-mcp) - Zero-config Bitcoin MCP for fees, mempool, blocks, transactions, mining, price, and supply data.
 - [Bitcoin Blockchain Data MCP](https://github.com/JamesANZ/bitcoin-mcp) - Bitcoin data MCP for real-time Blockchain information.
+- [BlockSight MCP](https://blocksight.live/claude) - Official BlockSight hosted MCP for read-only Bitcoin mainnet data: block height, latest blocks, block summaries, recommended fees, network status, transactions, and address summaries, with no API key or local install.
 
 ## Layer-1 and Cross-Chain
 
