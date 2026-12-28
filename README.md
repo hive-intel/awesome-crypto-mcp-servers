@@ -614,6 +614,7 @@ This is a curated list, not an add-only catalog. Entries should stay useful to a
 - [Hive Intelligence](https://github.com/hive-intel/hive-sdk) - Managed crypto market infrastructure for AI agents, combining hosted MCP, local stdio, SDKs, and skills across multiple providers and crypto workflows.
 - [Universal Crypto MCP](https://github.com/nirholas/universal-crypto-mcp) - Multi-chain crypto MCP with swaps, bridges, gas, staking, lending, and plugin-based Blockchain interactions.
 - [Heurist Mesh MCP Server](https://github.com/heurist-network/heurist-mesh-mcp-server) - Web3 agent and analytics MCP surface for Heurist's mesh of specialized agents.
+- [R7Lab MCP](https://github.com/R7lab/r7lab-mcp-actors) - Read-only hosted Streamable HTTP MCP server and zero-dependency Python stdio bridge (Official MCP Registry `io.github.R7lab/r7lab-mcp-actors`) providing 20 tools for token/wallet safety, DeFi yields, gas, stablecoin pegs, crypto sentiment, ENS/SNS, prediction markets, and Korea Kimchi Premium with no private keys or signing.
 
 ## Blockchain Data Infrastructure
 
