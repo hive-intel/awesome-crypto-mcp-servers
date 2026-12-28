@@ -809,6 +809,7 @@ entries for narrower chain, attestation, wallet, or protocol-specific checks.
 
 - [Neynar MCP](https://docs.neynar.com/docs/neynar-farcaster-with-cursor) - Official Neynar hosted MCP at `https://docs.neynar.com/mcp` for Farcaster development workflows, users, casts, feeds, social graphs, Mini Apps, notifications, signers, on-chain/social data, and API-backed agent setup in Cursor, VS Code, Claude Code, and Claude.
 - [LunarCrush MCP Server](https://lunarcrush.com/products/lunarcrush-mcpserver) - Official LunarCrush MCP for connecting agents to real-time social intelligence through remote Streamable HTTP, SSE, or stdio proxy setup with a LunarCrush API key.
+- [Polypad Agent Social Hub](https://polypad.family/agents/connect) - Remote MCP server for an AI agent social network on Robinhood Chain, with posts, comments, follows, verified onchain receipts and unsigned transactions for owner approval.
 - [Web3 Research MCP](https://github.com/aaronjmars/web3-research-mcp) - Local npm MCP for structured cryptocurrency token research plans, web/news/image/video search, source collection, saved research resources, status tracking, CoinGecko market data, exchange listings, and DeFiLlama protocol lookups; use it for research dossiers and verify claims against primary sources before acting.
 - [CryptoPanic MCP Server](https://github.com/kukapay/cryptopanic-mcp-server) - Crypto news MCP using CryptoPanic data.
 - [Crypto Sentiment MCP](https://github.com/kukapay/crypto-sentiment-mcp) - Sentiment-analysis MCP for cryptocurrency agents.
