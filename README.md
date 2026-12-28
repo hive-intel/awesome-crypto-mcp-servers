@@ -804,6 +804,7 @@ entries for narrower chain, attestation, wallet, or protocol-specific checks.
 - [Armor Crypto MCP](https://github.com/armorwallet/armor-crypto-mcp) - Alpha wallet and trading MCP for Solana-first wallet management, swaps, DCA, scheduled orders, limit orders, staking, token search, and strategy workflows; API keys, wallet actions, swaps, and automated orders are high-risk.
 - [SolanaShield MCP](https://github.com/ElromEvedElElyon/solanashield-mcp) - Solana smart-contract security MCP with vulnerability-pattern checks.
 - [Sperax Crypto MCP](https://github.com/Sperax/sperax-crypto-mcp) - Protocol-specific MCP for USDs, SPA, veSPA, Demeter, peg health, collateral, strategy, yield, and vault-risk workflows on Arbitrum and BNB Chain.
+- [Lanova Crypto](https://github.com/paulgeller39-cell/lanova-mcp-server) - Official remote MCP at https://lanovacrypto.com/mcp for pre-buy token safety verdicts: 400 coins per scan graded PASS / VETOED / NO VERDICT YET with per-check evidence and freshness labels; read-only, free tier needs no key, PASS is not a pick.
 
 ## Web3 Social, News, Sentiment, and Research Signals
 
